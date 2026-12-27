@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_i94_formats",
+  "source_file": "I94_SAS_Labels_Descriptions.sas",
+  "source_blob_sha": "81fd02048bf6f425255b92c401eae95b28a1373f",
+  "source_commit": "89096b703619dc02ca5d35a881dd676bda0263b4",
+  "notes": "PROC FORMAT definitions for I94 codes; libname path redirected to '.', a small data step + PROC PRINT appended to apply the formats"
+}
