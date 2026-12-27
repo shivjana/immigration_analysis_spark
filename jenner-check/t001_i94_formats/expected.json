@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-27T06:25:00Z",
+  "_captured_run_id": "r_faeec62cc095464980905f3938e68e54",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Format I94CNTYL has been output.",
+    "NOTE: Format $I94PRTL has been output.",
+    "NOTE: Format I94MODEL has been output.",
+    "NOTE: The data set WORK._CHECK has 2 observations and 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
